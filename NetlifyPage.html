@@ -1,92 +1,128 @@
-💰 LoanWiseHub
-Home
-Services
-About
-Contact
-Apply Now
-Find the Best Loan Offers Worldwide
-Compare lenders & get approved fast
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LoanWiseHub</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; line-height:1.6; }
+    header { background:#007BFF; color:white; padding:20px 0; text-align:center; }
+    nav { display:flex; justify-content:center; gap:20px; background:#0056b3; padding:10px 0; }
+    nav a { color:white; text-decoration:none; font-weight:bold; }
+    section { padding:40px 20px; max-width:1200px; margin:auto; }
+    h1,h2,h3 { color:#333; }
+    .btn { display:inline-block; padding:10px 20px; background:#007BFF; color:white; text-decoration:none; border-radius:5px; margin-top:10px; }
+    .services, .trusted, .form-section { display:grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .service-box, .trusted-box { border:1px solid #ccc; padding:20px; border-radius:5px; text-align:center; }
+    footer { background:#222; color:white; text-align:center; padding:20px; margin-top:40px; }
+    input, select { width:100%; padding:10px; margin:10px 0; border:1px solid #ccc; border-radius:5px; }
+  </style>
+</head>
+<body>
 
-Get Loan Offers
-Start Free Application
-✓
-Trusted by
-50,000+
-Users Worldwide
-About LoanWiseHub
-LoanWiseHub is a leading global financial marketplace connecting borrowers with trusted lenders across 30+ countries. Our platform empowers individuals and businesses to compare loan products side-by-side, ensuring you always find the most competitive rates with complete transparency.
+<header>
+  <h1>💰 LoanWiseHub</h1>
+  <p>Find the Best Loan Offers Worldwide</p>
+  <p>Compare lenders & get approved fast</p>
+  <a href="#application" class="btn">Get Loan Offers</a>
+  <a href="#application" class="btn">Start Free Application</a>
+</header>
 
-🌍
-30+ Countries
-Global reach with local expertise
+<nav>
+  <a href="#home">Home</a>
+  <a href="#services">Services</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+  <a href="#application">Apply Now</a>
+</nav>
 
-🔍
-Transparent Comparisons
-Zero hidden fees, ever
+<section id="trusted">
+  <h2>✓ Trusted by 50,000+ Users Worldwide</h2>
+</section>
 
-⚡
-Fast Approvals
-Get decisions in minutes
+<section id="about">
+  <h2>About LoanWiseHub</h2>
+  <p>LoanWiseHub is a leading global financial marketplace connecting borrowers with trusted lenders across 30+ countries. Our platform empowers individuals and businesses to compare loan products side-by-side, ensuring you always find the most competitive rates with complete transparency.</p>
+  <div class="trusted">
+    <div class="trusted-box">🌍 30+ Countries<br>Global reach with local expertise</div>
+    <div class="trusted-box">🔍 Transparent Comparisons<br>Zero hidden fees, ever</div>
+    <div class="trusted-box">⚡ Fast Approvals<br>Get decisions in minutes</div>
+  </div>
+</section>
 
-Our Services
-💸
-Net Loan Express
-Get quick access to funds with minimal paperwork. Net Loan Express offers flexible repayment terms and competitive interest rates.
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="service-box">
+      💸 <h3>Net Loan Express</h3>
+      <p>Get quick access to funds with minimal paperwork. Flexible repayment terms and competitive interest rates.</p>
+      <a href="#application" class="btn">Apply Now →</a>
+    </div>
+    <div class="service-box">
+      🇺🇸 <h3>CASH USA LOAN</h3>
+      <p>Exclusively for US residents. Fast approval with loans up to $10,000.</p>
+      <a href="#application" class="btn">Apply Now →</a>
+    </div>
+    <div class="service-box">
+      ⚡ <h3>Instant Loan</h3>
+      <p>Need cash now? Funds delivered within hours of approval with a simple online application.</p>
+      <a href="#application" class="btn">Apply Now →</a>
+    </div>
+    <div class="service-box">
+      🔄 <h3>Bad Credit Loan</h3>
+      <p>Poor credit history? No problem. We connect you with lenders who help rebuild financial standing.</p>
+      <a href="#application" class="btn">Apply Now →</a>
+    </div>
+    <div class="service-box">
+      📅 <h3>Payday Loan</h3>
+      <p>Bridge the gap until your next paycheck. Short-term payday loans with transparent fees.</p>
+      <a href="#application" class="btn">Apply Now →</a>
+    </div>
+    <div class="service-box">
+      💳 <h3>Credit Cards</h3>
+      <p>Compare the best credit card offers worldwide. Find rewards cards or low-interest options that suit you.</p>
+      <a href="#application" class="btn">Apply Now →</a>
+    </div>
+  </div>
+</section>
 
-Apply Now →
-🇺🇸
-CASH USA LOAN
-Exclusively for US residents. Fast approval with loans up to $10,000. Trusted by thousands of American borrowers.
+<section id="application" class="form-section">
+  <h2>Start Your Free Application</h2>
+  <p>Applying takes less than 2 minutes. Fill in your details and we'll match you with the best lenders — no credit score impact, no hidden costs.</p>
+  <ul>
+    <li>✅ No application fee</li>
+    <li>✅ Instant lender matching</li>
+    <li>✅ Available in 30+ countries</li>
+    <li>✅ Secure & confidential</li>
+  </ul>
+  <form>
+    <input type="text" name="fullname" placeholder="Full Name" required>
+    <input type="text" name="phone" placeholder="Phone Number" required>
+    <input type="text" name="address" placeholder="Address" required>
+    <select name="loan_type" required>
+      <option value="">Select loan type</option>
+      <option value="net_loan_express">Net Loan Express</option>
+      <option value="cash_usa_loan">CASH USA LOAN</option>
+      <option value="instant_loan">Instant Loan</option>
+      <option value="bad_credit_loan">Bad Credit Loan</option>
+      <option value="payday_loan">Payday Loan</option>
+      <option value="credit_card">Credit Cards</option>
+    </select>
+    <input type="submit" value="Submit Application" class="btn">
+  </form>
+</section>
 
-Apply Now →
-⚡
-Instant Loan
-Need cash now? Instant Loan delivers funds within hours of approval, with a simple online application process.
+<section id="contact">
+  <h2>Get in Touch</h2>
+  <p>Have questions? Our team is available 24/7 to help you find the right loan.</p>
+  <p>📧 Email: digitalraj033@gmail.com</p>
+  <p>📞 Phone: +19 8826993056</p>
+  <p>💬 Live Chat: Available 24/7</p>
+</section>
 
-Apply Now →
-🔄
-Bad Credit Loan
-Poor credit history? No problem. We connect you with lenders who specialize in helping people rebuild their financial standing.
+<footer>
+  <p>© 2026 LoanWiseHub. All rights reserved. Financial Marketplace Operating in 30+ Countries</p>
+</footer>
 
-Apply Now →
-📅
-Payday Loan
-Bridge the gap until your next paycheck. Short-term payday loans with transparent fees and no hidden charges.
-
-Apply Now →
-💳
-Credit Cards
-Compare the best credit card offers worldwide. From rewards cards to low-interest options — find the card that fits your lifestyle.
-
-Apply Now →
-Start Your Free Application
-Applying takes less than 2 minutes. Fill in your details and we'll match you with the best lenders in your region — no credit score impact, no hidden costs.
-
-✅ No application fee
-✅ Instant lender matching
-✅ Available in 30+ countries
-✅ Secure & confidential
-Get Matched Now
-Full Name
-John Doe
-Phone Number
-+1 555 000 0000
-Address
-123 Main St, City, Country
-Loan Type
-
-Select loan type
-Submit Application
-Get in Touch
-Have questions? Our team is available 24/7 to help you find the right loan.
-
-📧
-Email
-digitalraj033@gmail.com
-📞
-Phone
-+19 8826993056
-💬
-Live Chat
-Available 24/7
-© 2026 LoanWiseHub. All rights reserved.  |  Financial Marketplace Operating in 30+ Countries
+</body>
+</html>
